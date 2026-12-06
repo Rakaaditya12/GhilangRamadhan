@@ -111,7 +111,7 @@ html {
   animation: gambarFooter 25s linear infinite;
 }
 
-#query-header {
+/* #query-header {
   animation: queryHeader 20s linear infinite;
 }
 
@@ -119,7 +119,7 @@ html {
   to {
     background-image: url(/pictures/hutan-4-background.jpg);
   }
-}
+} */
 
 @keyframes gambarFooter {
   0% {

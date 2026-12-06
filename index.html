@@ -32,132 +32,135 @@
   </head>
   <body class="font-[Poppins] bg-[#0A1A0C]" id="content-pendaki">
     <header
-      class="top-0 sticky w-full z-[9999] backdrop-blur-[6px] bg-red-500 py-2 border-b-1 border-b-black/10 bg-white"
+      class="top-0 relative w-full z-0 backdrop-blur-[6px] border-b-1 border-b-black/10 bg-[url(/pictures/hutan-2-background.jpg)] bg-cover bg-center bg-no-repeat shadow-xl shadow-black/80 overflow-hidden border-b-1 border-b-green-900"
       id="navbar-nav"
     >
-      <section
-        class="flex flex-row w-full justify-between items-center lg:flex-row md:flex-row max-md:flex-row md:items-center animate__animated animate__backInLeft"
-      >
-        <nav
-          class="flex gap-3 items-center ml-8 p-2 lg:ml-8 md:ml-8 max-md:ml-4 cursor-pointer"
+      <div class="flex flex-col gap-3">
+        <div
+          class="flex w-full sticky top-0 justify-between z-[9999] items-center lg:flex-row md:flex-row max-md:flex-row md:items-center animate__animated animate__backInLeft"
         >
-          <a href="index.html">
-            <img
-              src="/pictures/gilang_logo_panah.png"
-              alt="gambar.png"
-              class="top-0 w-7 h-7 rounded-full animate-pulse"
-            />
-          </a>
-          <div class="flex flex-col gap-1">
-            <a
-              href="index.html"
-              class="relative top-1 text-black text-[14px] font-[Poppins] font-[500]"
-              >Ghilang</a
+          <div
+            class="sticky top-0 w-full py-2 flex w-full justify-between z-[9999] items-center"
+          >
+            <nav
+              class="flex gap-3 items-center ml-8 p-2 lg:ml-8 md:ml-8 max-md:ml-4 cursor-pointer"
             >
-            <a
-              href="index.html"
-              class="text-black text-[11px] font-[300] tracking-[1px]"
-              >MOUNTAIN PERSON</a
+              <a href="index.html">
+                <img
+                  src="/pictures/gilang_logo_panah.png"
+                  alt="gambar.png"
+                  class="top-0 w-7 h-7 rounded-full animate-pulse"
+                />
+              </a>
+              <div class="flex flex-col gap-1">
+                <a
+                  href="index.html"
+                  class="relative top-1 text-white text-[14px] font-[Poppins] font-[700]"
+                  >Ghilang</a
+                >
+                <a
+                  href="index.html"
+                  class="text-white text-[11px] font-[500] tracking-[1px]"
+                  >MOUNTAIN PERSON</a
+                >
+              </div>
+            </nav>
+
+            <nav
+              class="flex gap-6 mr-7 tracking-[] text-sm items-center px-1 py-1 max-md:mr-0 max-md:hidden"
+              id="menu"
             >
+              <a
+                href="#"
+                class="relative text-sm text-white font-[500] p-2 hover:opacity-70 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-white before:transition-all hover:before:w-10.5 max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
+                id="navbar-home"
+                >Home</a
+              >
+              <a
+                href="#"
+                class="relative text-sm text-white font-[500] p-2 hover:opacity-70 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-white before:transition-all hover:before:w-11 max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
+                id="navbar-about"
+                >About</a
+              >
+              <a
+                href="#"
+                class="relative text-sm text-white font-[500] p-2 hover:opacity-70 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-white before:transition-all hover:before:w-12 max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
+                id="navbar-hobby"
+                >Hobby</a
+              >
+              <a
+                href="#"
+                class="relative text-sm text-white font-[500] p-2 hover:opacity-70 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-white before:transition-all hover:before:w-[59px] max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
+                id="navbar-contact"
+                >Contact</a
+              >
+
+              <img
+                src="/pictures/x-solid-full.svg"
+                alt="images-x"
+                class="cursor-pointer hidden max-md:flex absolute top-0 w-8 h-8 right-3 cursor-pointer"
+              />
+            </nav>
+            <nav
+              class="lg:hidden max-lg:hidden md:hidden max-md:flex max-md:mr-7"
+              id="head-menu"
+            >
+              <i
+                class="fa-solid fa-bars text-xl cursor-pointer text-white/90"
+                id="menu-toggle"
+              ></i>
+            </nav>
           </div>
-        </nav>
-
-        <nav
-          class="flex gap-6 mr-7 tracking-[2px] text-sm items-center px-1 py-1 max-md:mr-0 max-md:hidden"
-          id="menu"
+        </div>
+        <div
+          class="flex flex-row relative justify-around items-center py-15 max-md:flex-col lg:flex-row md:flex-col"
+          id="query-header"
         >
-          <a
-            href="#"
-            class="relative opacity-80 text-sm text-black p-2 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-gray-950 before:transition-all hover:before:w-12 max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
-            id="navbar-home"
-            >Home</a
+          <section
+            class="p-2 flex flex-col [word-spacing:4px] gap-3 animate__animated animate__backInDown"
           >
-          <a
-            href="#"
-            class="relative opacity-80 text-sm text-black p-2 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-gray-950 before:transition-all hover:before:w-[50px] max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
-            id="navbar-about"
-            >About</a
-          >
-          <a
-            href="#"
-            class="relative opacity-80 text-sm text-black p-2 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-gray-950 before:transition-all hover:before:w-[53px] max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
-            id="navbar-hobby"
-            >Hobby</a
-          >
-          <a
-            href="#"
-            class="relative opacity-80 text-sm text-black p-2 before:content-[''] before:absolute before:w-0 before:bottom-0 before:h-px before:bg-black before:transition-all hover:before:w-17.5 max-md:text-2xl max-md:text-black max-md:font-[700] max-md:hover:rounded-none max-md:hover:bg-black max-md:hover:bg-transparent max-md:hover:dark:text-green-300 max-md:hover:before:hidden"
-            id="navbar-contact"
-            >Contact</a
-          >
-
-          <img
-            src="/pictures/x-solid-full.svg"
-            alt="images-x"
-            class="cursor-pointer hidden max-md:flex absolute top-0 w-8 h-8 right-3 cursor-pointer"
-          />
-        </nav>
-        <nav
-          class="lg:hidden max-lg:hidden md:hidden max-md:flex max-md:mr-7"
-          id="head-menu"
-        >
-          <i
-            class="fa-solid fa-bars text-xl cursor-pointer text-black/85"
-            id="menu-toggle"
-          ></i>
-        </nav>
-      </section>
-    </header>
-
-    <div class="relative z-0 top-0 font-[Poppins, sans-serif] w-full">
-      <div
-        class="flex flex-row relative justify-around items-center py-15 bg-[url(/pictures/hutan-2-background.jpg)] bg-cover bg-center bg-no-repeat shadow-xl shadow-black/80 overflow-hidden w-full border-b-1 border-b-green-900 max-md:flex-col lg:flex-row md:flex-col"
-        id="query-header"
-      >
-        <section
-          class="p-2 flex flex-col [word-spacing:4px] gap-3 animate__animated animate__backInDown"
-        >
-          <h1 class="text-orange-500 font-[sans-serif] tracking-[3px]">
-            PENDAKI
-            <i class="fa-solid fa-circle text-[3px] relative bottom-1"></i> 11
-            PUNCAK INDONESIA
-          </h1>
-          <h1
-            class="text-4xl font-[sans-serif] mt-2 text-white font-[900] leading-[60px] max-sm:text-2xl"
-          >
-            HALO, SAYA GHILANG<br /><span
-              class="text-[16px] italic text-white text-center px-3.5 py-2 rounded-full backdrop-blur-[5px] border-1 border-white/30 max-sm:text-[13px]"
-              >Pendaki, Explorer, &amp; Runner</span
+            <h1 class="text-orange-500 font-[sans-serif] tracking-[3px]">
+              PENDAKI
+              <i class="fa-solid fa-circle text-[3px] relative bottom-1"></i>
+              11 PUNCAK INDONESIA
+            </h1>
+            <h1
+              class="text-4xl font-[sans-serif] mt-2 text-white font-[900] leading-[60px] max-sm:text-2xl"
             >
-          </h1>
-          <p
-            class="w-150 text-lg text-justify text-white opacity-80 max-sm:text-[15px] max-sm:w-full"
-          >
-            Di waktu senggang saya lebih sering ada di jalur pendakian daripada
-            di rumah. Buat saya, jalan kaki berjam-jam sambil mikul carrier itu
-            justru cara paling ampuh buat "reset" kepala setelah minggu yang
-            padat. Ini kumpulan cerita, puncak yang sudah didaki, dan hobi lain
-            yang saya tekuni — sebagian besar juga lahir dari kebiasaan sering
-            naik-turun gunung.
-          </p>
-          <p
-            class="bg-green-500 w-50 text-center px-2 rounded-full py-2.5 text-white hover:bg-mist-500/50 hover:text-black hover:cursor-pointer transition duration-300"
-          >
-            <span class="text-[13px]" id="logo-puncaksaya"
-              >Lihat puncak saya</span
+              HALO, SAYA GHILANG<br /><span
+                class="text-[16px] italic text-white text-center px-3.5 py-2 rounded-full backdrop-blur-[5px] border-1 border-white/30 max-sm:text-[13px]"
+                >Pendaki, Explorer, &amp; Runner</span
+              >
+            </h1>
+            <p
+              class="w-150 text-lg text-justify text-white opacity-80 max-sm:text-[15px] max-sm:w-full"
             >
-            <i class="fa-solid fa-arrow-right text-xs"></i>
-          </p>
-        </section>
-        <div class="top-0">
-          <img
-            src="/pictures/foto-1.png"
-            alt="gambar.png"
-            class="w-80 h-100 rounded-2xl animate__animated animate__bounceInDown animate__delay-1s brightness-90 drop-shadow-xl md:mask-t-from-60% md:mask-t-to-100% md:mask-l-from-60% md:mask-l-to-100% md:mask-r-from-60% md:mask-r-to-96% md:mask-b-from-60% md:mask-b-to-95% max-md:mask-t-from-60% max-md:mask-t-to-100% max-md:mask-l-from-60% md:mask-l-to-100% max-md:mask-r-from-60% max-md:mask-r-to-96% max-md:mask-b-from-60% max-md:mask-b-to-95%"
-          />
+              Di waktu senggang saya lebih sering ada di jalur pendakian
+              daripada di rumah. Buat saya, jalan kaki berjam-jam sambil mikul
+              carrier itu justru cara paling ampuh buat "reset" kepala setelah
+              minggu yang padat. Ini kumpulan cerita, puncak yang sudah didaki,
+              dan hobi lain yang saya tekuni — sebagian besar juga lahir dari
+              kebiasaan sering naik-turun gunung.
+            </p>
+            <p
+              class="bg-green-500 w-50 text-center px-2 rounded-full py-2.5 text-white hover:bg-mist-500/50 hover:text-black hover:cursor-pointer transition duration-300"
+            >
+              <span class="text-[13px]" id="logo-puncaksaya"
+                >Lihat puncak saya</span
+              >
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </p>
+          </section>
+          <div class="top-0">
+            <img
+              src="/pictures/foto-1.png"
+              alt="gambar.png"
+              class="w-80 h-100 rounded-2xl animate__animated animate__bounceInDown animate__delay-1s brightness-90 drop-shadow-xl md:mask-t-from-60% md:mask-t-to-100% md:mask-l-from-60% md:mask-l-to-100% md:mask-r-from-60% md:mask-r-to-96% md:mask-b-from-60% md:mask-b-to-95% max-md:mask-t-from-60% max-md:mask-t-to-100% max-md:mask-l-from-60% md:mask-l-to-100% max-md:mask-r-from-60% max-md:mask-r-to-96% max-md:mask-b-from-60% max-md:mask-b-to-95%"
+            />
+          </div>
         </div>
       </div>
-    </div>
+    </header>
 
     <div
       class="top-0 p-1 relative z-0 border-b-1 border-b-green-900 w-full mask-l-from-80% mask-l-to-95% mask-r-from-80% mask-r-to-95% overflow-hidden"
@@ -579,47 +582,48 @@
       </div>
     </div>
 
-    <div
-      class="flex flex-col relative z-0 justify-center items-center h-[80vh] bg-[url(/pictures/footer-bg-6.jpg)] bg-cover bg-no-repeat bg-center w-full mask-t-from-60% mask-t-to-100% gap-4 mask-b-from-80% mask-b-to-95% shadow-2xl shadow-white border-2 border-white"
-      id="gambar-footer"
-    >
-      <div class="flex flex-col gap-3">
-        <p class="text-green-500 text-center text-xl tracking-[2px]">HUBUNGI</p>
-        <h1
-          class="text-6xl text-white font-bold md:text-center max-md:text-center"
-        >
-          YUK NGOBROL
-        </h1>
-      </div>
-      <div class="flex flex-col">
-        <p class="text-white font-[200] md:text-center max-md:text-center">
-          mau tanya soal pendakian, kolaborasi trip, atau sekadar berbagi cerita
-          tentang gunung?
-        </p>
-      </div>
-      <div class="flex flex-row gap-8 items-center mt-5">
-        <a
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=giharamahatun@gmail.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-white font-bold bg-green-500 px-8 py-3 rounded-full hover:opacity-70 transition duration-[0.5s]"
-          >Kirim Email</a
-        >
-        <a
-          href="https://www.instagram.com/ggilangrmdhan/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="backdrop-blur-[2px] bg-white/30 px-8 py-3 rounded-full border-1 border-white/30 hover:border-white transition duration-[0.4s]"
-          >Instagram</a
-        >
-      </div>
-    </div>
+    <div class="flex flex-col w-full" id="content-footer">
+      <footer
+        class="flex flex-col relative z-0 justify-center w-full items-center h-[80vh] bg-[url(/pictures/footer-bg-6.jpg)] bg-cover bg-no-repeat bg-center w-full mask-t-from-60% mask-t-to-100% gap-4 mask-b-from-80% mask-b-to-95% shadow-2xl shadow-white border-2 border-white"
+        id="gambar-footer"
+      >
+        <div class="flex flex-col gap-3">
+          <p class="text-green-500 text-center text-xl tracking-[2px]">
+            HUBUNGI
+          </p>
+          <h1
+            class="text-6xl text-white font-bold md:text-center max-md:text-center"
+          >
+            YUK NGOBROL
+          </h1>
+        </div>
+        <div class="flex flex-col">
+          <p class="text-white font-[200] md:text-center max-md:text-center">
+            mau tanya soal pendakian, kolaborasi trip, atau sekadar berbagi
+            cerita tentang gunung?
+          </p>
+        </div>
+        <div class="flex flex-row gap-8 items-center mt-5">
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=giharamahatun@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-white font-bold bg-green-500 px-8 py-3 rounded-full hover:opacity-70 transition duration-[0.5s]"
+            >Kirim Email</a
+          >
+          <a
+            href="https://www.instagram.com/ggilangrmdhan/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="backdrop-blur-[2px] bg-white/30 px-8 py-3 rounded-full border-1 border-white/30 hover:border-white transition duration-[0.4s]"
+            >Instagram</a
+          >
+        </div>
+      </footer>
 
-    <footer
-      class="mx-auto max-w-full bg-linear-to-r from-green-950 via-[#0A1A0C] to-green-950 border-t-1 border-t-white/20 relative z-0"
-      id="content-footer"
-    >
-      <div class="w-max-content">
+      <div
+        class="bg-linear-to-r from-green-950 via-[#0A1A0C] to-green-950 border-t-1 border-t-white/20 relative z-0"
+      >
         <div
           class="flex flex-row justify-between ml-7 items-center py-6 px-3 h-[20vh] max-md:flex-col max-md:gap-3 max-md:h-full"
         >
@@ -652,7 +656,6 @@
               class="transition duration-300 hover:text-green-500 text-xl text-white/50"
               ><i class="fa-brands fa-strava"></i
             ></a>
-            <!-- https://mail.google.com/mail/?view=cm&fs=1&to=giharamahatun@gmail.com -->
             <a
               href="https://mail.google.com/mail/?view=cm&fs=1&to=giharamahatun@gmail.com"
               target="_blank"
@@ -663,7 +666,7 @@
           </div>
         </div>
       </div>
-    </footer>
+    </div>
 
     <script src="project.js"></script>
   </body>
