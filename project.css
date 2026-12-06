@@ -107,20 +107,6 @@ html {
   }
 }
 
-#gambar-footer {
-  animation: gambarFooter 25s linear infinite;
-}
-
-/* #query-header {
-  animation: queryHeader 20s linear infinite;
-}
-
-@keyframes queryHeader {
-  to {
-    background-image: url(/pictures/hutan-4-background.jpg);
-  }
-} */
-
 @keyframes gambarFooter {
   0% {
     background-image: url(/pictures/footer-bg-6.jpg);
