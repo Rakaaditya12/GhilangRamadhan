@@ -412,11 +412,13 @@ function scrollBtnUp(btnScrollUp, navbarNav, smooth, top, left) {
   });
 
   getBtnScroll.addEventListener("click", () => {
-    window.scrollTo({
-      behavior: smooth,
-      top: top,
-      left: left,
-    });
+    setTimeout(() => {
+      window.scrollTo({
+        behavior: smooth,
+        top: top,
+        left: left,
+      });
+    }, 200);
   });
 
   return (getBtnScroll, getNavbarNav);
