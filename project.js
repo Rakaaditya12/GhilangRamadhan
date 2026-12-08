@@ -403,11 +403,11 @@ function scrollBtnUp(btnScrollUp, navbarNav, smooth, top, left) {
     if (window.scrollY > getNavbarNav.scrollHeight) {
       getBtnScroll.style.display = "flex";
       getBtnScroll.style.transition = "1s";
-      getBtnScroll.style.translate = "0px 36em";
+      getBtnScroll.style.opacity = "100";
+      getBtnScroll.style.height = "fit-content";
     } else {
       getBtnScroll.style.display = "";
-      getBtnScroll.style.transition = "1s";
-      getBtnScroll.style.translate = "";
+      getBtnScroll.style.opacity = "";
     }
   });
 
