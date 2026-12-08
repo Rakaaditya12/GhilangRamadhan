@@ -394,3 +394,31 @@ function menuClick() {
   });
 }
 menuClick();
+
+function scrollBtnUp(btnScrollUp, navbarNav, smooth, top, left) {
+  const getBtnScroll = document.getElementById(btnScrollUp);
+  const getNavbarNav = document.getElementById(navbarNav);
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > getNavbarNav.scrollHeight) {
+      getBtnScroll.style.display = "flex";
+      getBtnScroll.style.transition = "1s";
+      getBtnScroll.style.translate = "0px 36em";
+    } else {
+      getBtnScroll.style.display = "";
+      getBtnScroll.style.transition = "1s";
+      getBtnScroll.style.translate = "";
+    }
+  });
+
+  getBtnScroll.addEventListener("click", () => {
+    window.scrollTo({
+      behavior: smooth,
+      top: top,
+      left: left,
+    });
+  });
+
+  return (getBtnScroll, getNavbarNav);
+}
+scrollBtnUp("btn-scroll-up", "navbar-nav", "smooth", 0, 0);
