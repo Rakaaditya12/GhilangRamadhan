@@ -401,12 +401,7 @@ function scrollBtnUp(btnScrollUp, navbarNav, gambarFooter, smooth, top, left) {
   const getGambarFooter = document.getElementById(gambarFooter);
 
   window.addEventListener("scroll", () => {
-    if (window.scrollY > getNavbarNav.scrollHeight) {
-      getBtnScroll.style.transition = "0.4s";
-      getBtnScroll.style.opacity = "100";
-      getBtnScroll.style.height = "fit-content";
-      getBtnScroll.style.transform = "translateX(-6em)";
-    } else if (window.scrollY > 5000) {
+    if (window.scrollY > getNavbarNav.scrollHeight || window.scrollY > 5000) {
       getBtnScroll.style.transition = "0.4s";
       getBtnScroll.style.opacity = "100";
       getBtnScroll.style.height = "fit-content";
