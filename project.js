@@ -406,6 +406,11 @@ function scrollBtnUp(btnScrollUp, navbarNav, gambarFooter, smooth, top, left) {
       getBtnScroll.style.opacity = "100";
       getBtnScroll.style.height = "fit-content";
       getBtnScroll.style.transform = "translateX(-6em)";
+    } else if (window.scrollY > 5000) {
+      getBtnScroll.style.transition = "0.4s";
+      getBtnScroll.style.opacity = "100";
+      getBtnScroll.style.height = "fit-content";
+      getBtnScroll.style.transform = "translateX(-6em)";
     } else {
       getBtnScroll.style.display = "";
       getBtnScroll.style.opacity = "";
@@ -422,16 +427,6 @@ function scrollBtnUp(btnScrollUp, navbarNav, gambarFooter, smooth, top, left) {
     });
 
     if (window.scrollY > 3960) {
-      getBtnScroll.style.bottom = "100px";
-      getBtnScroll.style.opacity = "0";
-      getBtnScroll.style.transform = "translateX(30px)";
-    } else {
-      getBtnScroll.style.bottom = "";
-      getBtnScroll.style.opacity = "100";
-      getBtnScroll.style.transform = "translateX()";
-    }
-
-    if (window.scrollY > 5000) {
       getBtnScroll.style.bottom = "100px";
       getBtnScroll.style.opacity = "0";
       getBtnScroll.style.transform = "translateX(30px)";
