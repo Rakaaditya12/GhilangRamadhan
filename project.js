@@ -395,32 +395,34 @@ function menuClick() {
 }
 menuClick();
 
-function scrollBtnUp(btnScrollUp, navbarNav, smooth, top, left) {
+function scrollBtnUp(btnScrollUp, navbarNav, gambarFooter, smooth, top, left) {
   const getBtnScroll = document.getElementById(btnScrollUp);
   const getNavbarNav = document.getElementById(navbarNav);
+  const getGambarFooter = document.getElementById(gambarFooter);
 
   window.addEventListener("scroll", () => {
     if (window.scrollY > getNavbarNav.scrollHeight) {
-      getBtnScroll.style.display = "flex";
+      // getBtnScroll.style.display = "flex";
       getBtnScroll.style.transition = "0.4s";
       getBtnScroll.style.opacity = "100";
       getBtnScroll.style.height = "fit-content";
+      getBtnScroll.style.transform = "translateX(-6em)";
     } else {
       getBtnScroll.style.display = "";
       getBtnScroll.style.opacity = "";
+      getBtnScroll.style.transform = "";
     }
+    getBtnScroll.addEventListener("click", () => {
+      setTimeout(() => {
+        window.scrollTo({
+          behavior: smooth,
+          top: top,
+          left: left,
+        });
+      }, 200);
+    });
   });
 
-  getBtnScroll.addEventListener("click", () => {
-    setTimeout(() => {
-      window.scrollTo({
-        behavior: smooth,
-        top: top,
-        left: left,
-      });
-    }, 200);
-  });
-
-  return (getBtnScroll, getNavbarNav);
+  return (getBtnScroll, getNavbarNav, getGambarFooter);
 }
-scrollBtnUp("btn-scroll-up", "navbar-nav", "smooth", 0, 0);
+scrollBtnUp("btn-scroll-up", "navbar-nav", "gambar-footer", "smooth", 0, 0);
