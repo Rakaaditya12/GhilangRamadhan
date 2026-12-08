@@ -430,6 +430,16 @@ function scrollBtnUp(btnScrollUp, navbarNav, gambarFooter, smooth, top, left) {
       getBtnScroll.style.opacity = "100";
       getBtnScroll.style.transform = "translateX()";
     }
+
+    if (window.scrollY > 5000) {
+      getBtnScroll.style.bottom = "100px";
+      getBtnScroll.style.opacity = "0";
+      getBtnScroll.style.transform = "translateX(30px)";
+    } else {
+      getBtnScroll.style.bottom = "";
+      getBtnScroll.style.opacity = "100";
+      getBtnScroll.style.transform = "translateX()";
+    }
   });
 
   return (getBtnScroll, getNavbarNav, getGambarFooter);
