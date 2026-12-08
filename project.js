@@ -402,7 +402,7 @@ function scrollBtnUp(btnScrollUp, navbarNav, smooth, top, left) {
   window.addEventListener("scroll", () => {
     if (window.scrollY > getNavbarNav.scrollHeight) {
       getBtnScroll.style.display = "flex";
-      getBtnScroll.style.transition = "1s";
+      getBtnScroll.style.transition = "0.4s";
       getBtnScroll.style.opacity = "100";
       getBtnScroll.style.height = "fit-content";
     } else {
